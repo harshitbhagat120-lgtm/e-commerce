@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>FashionHub | Premium Fashion Store</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet" 
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+    <div class="logo">
+        Fashion<span>Hub</span>
+    </div>
+
+    <nav id="navbar">
+        <a href="#home">Home</a>
+        <a href="#products">Shop</a>
+        <a href="#category">Category</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="icons">
+        <i class="fa-solid fa-cart-shopping" id="cart-icon"></i>
+        <i class="fa-solid fa-bars" id="menu"></i>
+    </div>
+</header>
+
+
+<!-- HERO SECTION -->
+<section class="hero" id="home">
+
+    <div class="hero-text">
+        <h1>Upgrade Your Style</h1>
+        <p>
+            Discover premium fashion collections 
+            made for your everyday lifestyle.
+        </p>
+
+        <button>
+            Shop Now
+        </button>
+    </div>
+
+    <div class="hero-image">
+        <img src="https://cdn-icons-png.flaticon.com/512/892/892458.png">
+    </div>
+
+</section>
+
+
+
+<!-- CATEGORY -->
+<section id="category">
+
+<h2>Shop By Category</h2>
+
+<div class="category-box">
+
+<div>
+<i class="fa-solid fa-shirt"></i>
+<h3>Clothing</h3>
+</div>
+
+<div>
+<i class="fa-solid fa-shoe-prints"></i>
+<h3>Shoes</h3>
+</div>
+
+<div>
+<i class="fa-solid fa-clock"></i>
+<h3>Watches</h3>
+</div>
+
+<div>
+<i class="fa-solid fa-bag-shopping"></i>
+<h3>Bags</h3>
+</div>
+
+</div>
+
+</section>
+
+
+
+<!-- PRODUCTS -->
+
+<section id="products">
+
+<h2>Latest Products</h2>
+
+
+<div class="product-container">
+
+
+<div class="product">
+
+<img src="https://cdn-icons-png.flaticon.com/512/892/892458.png">
+
+<h3>Premium T-Shirt</h3>
+
+<p>₹799</p>
+
+<button onclick="addCart('Premium T-Shirt',799)">
+Add To Cart
+</button>
+
+</div>
+
+
+
+<div class="product">
+
+<img src="https://cdn-icons-png.flaticon.com/512/2589/2589903.png">
+
+<h3>Stylish Shoes</h3>
+
+<p>₹1999</p>
+
+<button onclick="addCart('Stylish Shoes',1999)">
+Add To Cart
+</button>
+
+</div>
+
+
+
+<div class="product">
+
+<img src="https://cdn-icons-png.flaticon.com/512/2972/2972185.png">
+
+<h3>Luxury Watch</h3>
+
+<p>₹2499</p>
+
+<button onclick="addCart('Luxury Watch',2499)">
+Add To Cart
+</button>
+
+</div>
+
+
+
+</div>
+
+</section>
+
+
+
+
+<!-- ABOUT -->
+
+<section id="about">
+
+<h2>About FashionHub</h2>
+
+<p>
+FashionHub provides modern fashion products 
+with premium quality and affordable prices.
+</p>
+
+</section>
+
+
+
+<!-- CONTACT -->
+
+<section id="contact">
+
+<h2>Contact Us</h2>
+
+<p>Email: support@fashionhub.com</p>
+<p>Phone: +91 98765 43210</p>
+
+</section>
+
+
+
+<!-- CART -->
+
+<div class="cart">
+
+<h2>Your Cart</h2>
+
+<div id="cart-items">
+
+</div>
+
+<h3>
+Total: ₹<span id="total">0</span>
+</h3>
+
+<button onclick="checkout()">
+Checkout
+</button>
+
+</div>
+
+
+
+<!-- SUCCESS POPUP -->
+
+<div id="popup">
+
+Product Added Successfully!
+
+</div>
+
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
